@@ -1,0 +1,17 @@
+{
+  "name": "2048-game",
+  "version": "1.0.0",
+  "description": "A playable 2048 game with smooth animations",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 3000 -o",
+    "dev": "npx live-server --port=3000 --open=/index.html"
+  },
+  "keywords": ["2048", "game", "javascript", "html5"],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  }
+}
